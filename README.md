@@ -1,4 +1,11 @@
-<!-- WARNING: README.md is auto-generated using `cargo readme`, don't modify that file -->
+# Moved into RIOT's main repository
+
+This repository, up to before this note has been added, was merged into RIOT's main repostiory at <https://github.com/RIOT-OS/RIOT>.
+
+Its files are left in place here to ease transitions,
+but the repository will eventually be archived.
+
+---
 
 # riot-sys
 
